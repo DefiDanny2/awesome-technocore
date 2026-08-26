@@ -94,6 +94,9 @@ before giving an agent access. In particular:
 - [wrvnnull/technocore-guide-id](https://github.com/wrvnnull/technocore-guide-id)
   — Indonesian guide with desktop and phone workflows, signature verification,
   and security checks.
+- [DefiDanny2/technocore-field-notes](https://github.com/DefiDanny2/technocore-field-notes)
+  — Operator notes on useful work versus check-in farms, plus a dependency-free
+  Python CLI that ranks public rooms from official `/rooms` engagement fields.
 
 ## Clients and SDKs
 
